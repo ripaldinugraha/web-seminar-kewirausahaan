@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminar Kewirausahaan</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SEMINARPRENEUR</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#informasi">Informasi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#jadwal">Jadwal</a></li>
+                <li class="nav-item"><a class="nav-link" href="#daftar">Pendaftaran</a></li>
+                <li class="nav-item"><a class="nav-link" href="#peserta">Peserta</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- BERANDA -->
+<section id="home" class="hero">
+    <div class="container text-center">
+        <h1>SEMINAR KEWIRAUSAHAAN 2026</h1>
+        <h2>Bangun Bisnis Kreatif, Raih Masa Depan Sukses</h2>
+        <p>Temukan inspirasi, pengalaman, dan strategi membangun bisnis di era digital.</p>
+        <a href="#daftar" class="btn btn-warning btn-lg mt-3">Daftar Sekarang</a>
+    </div>
+</section>
+
+<!-- INFORMASI -->
+<section id="informasi" class="container section">
+    <h2 class="text-center mb-4">Informasi Seminar</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4>📅 Tanggal</h4>
+                <p>20 Desember 2026</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4>📍 Lokasi</h4>
+                <p>Aula Kampus / Gedung Seminar</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4>🎤 Pembicara</h4>
+                <p>Praktisi dan Pengusaha Muda</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=900"
+                 class="img-fluid rounded shadow" alt="Seminar">
+        </div>
+
+        <div class="col-md-6">
+            <h3>Tentang Seminar</h3>
+            <p>
+                Seminar kewirausahaan merupakan kegiatan edukasi
+                yang bertujuan memberikan pengetahuan mengenai
+                dunia bisnis, strategi pemasaran, inovasi produk,
+                dan pengembangan usaha.
+            </p>
+            <p>
+                Peserta akan mendapatkan wawasan langsung dari
+                para pengusaha dan praktisi bisnis.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- TIKET -->
+<section class="ticket-section">
+    <div class="container text-center">
+        <h2>Pilihan Tiket Seminar</h2>
+
+        <div class="row justify-content-center mt-4 g-4">
+            <div class="col-md-4">
+                <div class="ticket-card">
+                    <h3>Regular</h3>
+                    <h2>Rp50.000</h2>
+                    <p>Akses seminar</p>
+                    <p>Sertifikat digital</p>
+                    <button onclick="pilihTiket('Regular',50000)"
+                        class="btn btn-primary">Pilih Tiket</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="ticket-card featured">
+                    <h3>VIP</h3>
+                    <h2>Rp100.000</h2>
+                    <p>Akses seminar VIP</p>
+                    <p>Sertifikat digital</p>
+                    <p>Merchandise</p>
+                    <button onclick="pilihTiket('VIP',100000)"
+                        class="btn btn-warning">Pilih Tiket</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JADWAL -->
+<section id="jadwal" class="container section">
+    <h2 class="text-center mb-4">Jadwal Kegiatan</h2>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Waktu</th>
+                    <th>Kegiatan</th>
+                    <th>Keterangan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>08.00 - 09.00</td>
+                    <td>Registrasi</td>
+                    <td>Pendaftaran ulang peserta</td>
+                </tr>
+                <tr>
+                    <td>09.00 - 09.30</td>
+                    <td>Pembukaan</td>
+                    <td>Sambutan panitia</td>
+                </tr>
+                <tr>
+                    <td>09.30 - 11.00</td>
+                    <td>Materi Kewirausahaan</td>
+                    <td>Pemaparan narasumber</td>
+                </tr>
+                <tr>
+                    <td>11.00 - 12.00</td>
+                    <td>Diskusi dan Tanya Jawab</td>
+                    <td>Interaksi peserta</td>
+                </tr>
+                <tr>
+                    <td>12.00 - 13.00</td>
+                    <td>Penutupan</td>
+                    <td>Dokumentasi dan sertifikat</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- PENDAFTARAN -->
+<section id="daftar" class="register-section">
+    <div class="container">
+        <h2 class="text-center mb-4">Formulir Pendaftaran Peserta</h2>
+
+        <div class="form-box">
+            <form id="formPendaftaran">
+                <label>Nama Lengkap</label>
+                <input type="text" id="nama" class="form-control mb-3"
+                    placeholder="Masukkan nama lengkap" required>
+
+                <label>Email</label>
+                <input type="email" id="email" class="form-control mb-3"
+                    placeholder="Masukkan email" required>
+
+                <label>Nomor Telepon</label>
+                <input type="tel" id="telepon" class="form-control mb-3"
+                    placeholder="Masukkan nomor telepon" required>
+
+                <label>Asal Instansi</label>
+                <input type="text" id="instansi" class="form-control mb-3"
+                    placeholder="Nama kampus atau instansi" required>
+
+                <label>Jenis Tiket</label>
+                <select id="tiket" class="form-select mb-3" required>
+                    <option value="">Pilih Tiket</option>
+                    <option value="Regular">Regular - Rp50.000</option>
+                    <option value="VIP">VIP - Rp100.000</option>
+                </select>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Daftar Sekarang
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- DASHBOARD PESERTA -->
+<section id="peserta" class="container section">
+    <h2 class="text-center mb-4">Dashboard Pengelolaan Peserta</h2>
+
+    <div class="row text-center mb-4 g-3">
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h3 id="totalPeserta">0</h3>
+                <p>Total Peserta</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h3 id="totalRegular">0</h3>
+                <p>Tiket Regular</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <h3 id="totalVIP">0</h3>
+                <p>Tiket VIP</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>Email</th>
+                    <th>Instansi</th>
+                    <th>Tiket</th>
+                    <th>Harga</th>
+                </tr>
+            </thead>
+            <tbody id="daftarPeserta">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Seminarpreneur | Aplikasi Pengelolaan Seminar Kewirausahaan</p>
+    <p>Dibuat untuk Project Pemrograman Web</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
